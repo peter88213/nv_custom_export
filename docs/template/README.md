@@ -1,12 +1,10 @@
-[![Download the latest release](docs/img/download-button.png)](https://github.com/peter88213/nv_custom_export/raw/main/dist/nv_custom_export_v$Version.pyz)
-[![Changelog](docs/img/changelog-button.png)](docs/changelog.md)
-[![News/Feedback](docs/img/news-button.png)](https://github.com/peter88213/novelibre/discussions)
-[![Online help](docs/img/help-button.png)](https://peter88213.github.io/nv_custom_export/help/)
+[Home](https://peter88213.github.io/novelibre-en/) > nv_custom_export plugin
+
+---
 
 
-# nv_custom_export
 
-The [novelibre](https://github.com/peter88213/novelibre/) Python program helps authors organize novels.  
+The [novelibre](https://peter88213.github.io/novelibre-en/) Python program helps authors organize novels.  
 
 The plugin replaces the default templates for the *Final manuscript document* export
 with custom templates that can be provided either locally (per project), 
@@ -15,7 +13,7 @@ or globally (for all projects) by the user.
 
 ## Requirements
 
-- [novelibre](https://github.com/peter88213/novelibre/) version $ApiVersion+
+- [novelibre](https://peter88213.github.io/novelibre-en/) version $ApiVersion+
 
 ## Download and install
 
@@ -26,7 +24,8 @@ Download the latest release [nv_custom_export_v$Version.pyz](https://github.com/
 - Launch *nv_custom_export_v$Version.pyz* by double-clicking (Windows desktop),
 - or execute `python nv_custom_export_v$Version.pyz` (Windows), resp. `python3 nv_custom_export_v$Version.pyz` (Linux) on the command line.
 
-> [!IMPORTANT]
+> **Important**
+>
 > Many web browsers recognize the download as an executable file and offer to open it immediately. 
 > This starts the installation under Windows.
 > 
