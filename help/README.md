@@ -1,11 +1,11 @@
-[Project homepage](https://github.com/peter88213/nv_custom_export) > User guide
+[Home](https://peter88213.github.io/novelibre-en/) > [nv_custom_export plugin](../) > User guide
 
 ---
 
 # User guide
 
 This page refers to the latest 
-[nv_custom_export](https://github.com/peter88213/nv_custom_export/) release.
+[nv_custom_export](../) release.
 You can open it with **Help > nv_custom_export plugin help**.
 
 ---
